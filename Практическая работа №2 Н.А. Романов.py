@@ -128,11 +128,11 @@ try:
 except:
     count = 0
 
-if count == len(solved) and len(solved) == 2:
+if count == len(solved) and len(solved) == 3:
     print("Сундук распахнулся!")
     print("Внутри — золото, драгоценности и карта выхода!")
     print("Ты находишь путь наружу. Победа!")
-elif len(solved) == 2:
+elif len(solved) == 3:
     print("Ты решил обе загадки, но назвал неверное число.")
     print("Сундук остаётся закрытым. Ты уходишь ни с чем...")
 else:
